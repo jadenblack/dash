@@ -47,7 +47,7 @@
   },
   "devDependencies": {
     "husky": "8.0.3",
-    "lerna": "^6.6.2",
+    "lerna": "^9.0.4",
     "@lerna/filter-options": "^6.4.1"
   },
   "dependencies": {
